@@ -31,7 +31,7 @@ Repository = "https://gitlab.com/thelabnyc/django-logpipe"
 
 [dependency-groups]
 dev = [
-    "coverage==7.17.5",
+    "coverage==7.18.0",
     "ruff (>=0.17.6)",
     "moto (==5.2.6)",
     "boto3 (>=1.44.12,<2)",
