@@ -38,7 +38,7 @@ dev = [
     "boto3-stubs[kinesis] (>=1.44.18,<2)",
     "botocore-stubs (>=1.43.126,<2)",
     "psycopg2-binary (==2.9.13)",
-    "tox (>=4.67.20)",
+    "tox (>=4.67.21)",
     "pytz (==2026.6)",
     "kafka-python (==3.0.13)",
     "mypy (==2.4.1)",
