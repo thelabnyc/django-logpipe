@@ -667,7 +667,7 @@ dev = [
     { name = "pytz", specifier = "==2026.6" },
     { name = "ruff", specifier = ">=0.17.6" },
     { name = "tox", specifier = ">=4.67.21" },
-    { name = "tox-uv", specifier = ">=1.37.11" },
+    { name = "tox-uv", specifier = ">=1.37.12" },
     { name = "zensical", specifier = ">=0.1.5,<0.1.6" },
 ]
 
