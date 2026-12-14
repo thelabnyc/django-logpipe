@@ -1,4 +1,4 @@
-FROM registry.gitlab.com/thelabnyc/python:3.15@sha256:e08deefd35ca47786a7055c81059aafee819f6a60f01530dec2bf1a439865b94
+FROM registry.gitlab.com/thelabnyc/python:3.15@sha256:74e40fbe531a1d275827de67b1ba4d5768c98180f0bd6cd1b060bdb16b6c99fe
 
 RUN mkdir /code
 WORKDIR /code
