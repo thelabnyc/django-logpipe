@@ -48,7 +48,7 @@ dev = [
     "tox-uv (>=1.38.0)",
     "pymdown-extensions (>=13.1.2,<14)",
     "mkautodoc (>=0.2.0,<0.3)",
-    "zensical (>=0.1.5,<0.1.6)",
+    "zensical (>=0.1.6,<0.1.7)",
 ]
 
 [tool.hatch.build.targets.wheel]

@@ -3,8 +3,8 @@
   "private": true,
   "description": "Third-party files the docs site serves itself instead of loading from a CDN. Run bin/vendor-docs-assets.py to copy them into docs/vendor/.",
   "devDependencies": {
-    "@fontsource-variable/roboto": "5.3.0",
-    "@fontsource-variable/roboto-mono": "5.3.0"
+    "@fontsource-variable/roboto": "5.3.1",
+    "@fontsource-variable/roboto-mono": "5.3.1"
   },
   "docsAssets": {
     "@fontsource-variable/roboto": [
