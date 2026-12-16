@@ -46,7 +46,7 @@ dev = [
     "djangorestframework-stubs (==3.18.2)",
     "msgpack-types (>=0.8.0)",
     "tox-uv (>=1.39.0)",
-    "pymdown-extensions (>=13.1.2,<14)",
+    "pymdown-extensions (>=14.0,<15)",
     "mkautodoc (>=0.2.0,<0.3)",
     "zensical (>=0.1.6,<0.1.7)",
 ]
