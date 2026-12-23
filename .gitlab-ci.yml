@@ -1,3 +1,8 @@
+workflow:
+  rules:
+    - if: $CI_COMMIT_REF_PROTECTED == "true"
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+
 default:
   tags:
     - thelab-arm64
@@ -16,20 +21,9 @@ services:
   - spotify/kafka@sha256:cf8f8f760b48a07fb99df24fab8201ec8b647634751e842b67103a25a388981b
   - postgres:latest@sha256:4ef4dbc939d61acea57712655ddb4b4ab27419c913f94cca0cd57cb3ea3c2280
 
-cache:
-  key: "$CI_PROJECT_NAME"
-  paths:
-    - $HOME/.cache/pip
-
 include:
   - component: gitlab.com/thelabnyc/thelab-ci-components/review@0.12.0
   - component: gitlab.com/thelabnyc/thelab-ci-components/precommit@0.12.0
-    rules:
-      - if: $CI_PIPELINE_SOURCE == "schedule"
-        when: never
-      - if: $CI_COMMIT_BRANCH && $CI_COMMIT_REF_PROTECTED == "true"
-      - if: $CI_COMMIT_TAG && $CI_COMMIT_REF_PROTECTED == "true"
-      - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
   - component: gitlab.com/thelabnyc/thelab-ci-components/publish-gitlab-release@0.12.0
   - component: gitlab.com/thelabnyc/thelab-ci-components/publish-to-pypi@0.12.0
 
