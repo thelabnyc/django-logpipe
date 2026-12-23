@@ -663,7 +663,7 @@ dev = [
     { name = "msgpack-types", specifier = ">=0.8.0" },
     { name = "mypy", specifier = "==2.5.0" },
     { name = "psycopg2-binary", specifier = "==2.9.13" },
-    { name = "pymdown-extensions", specifier = ">=14.0,<15" },
+    { name = "pymdown-extensions", specifier = ">=14.0.1,<15" },
     { name = "pytz", specifier = "==2026.6" },
     { name = "ruff", specifier = ">=0.17.8" },
     { name = "tox", specifier = ">=4.71.1" },
